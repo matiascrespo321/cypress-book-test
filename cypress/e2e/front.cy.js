@@ -11,9 +11,6 @@ describe('Casos de prueba de FRONT', () => {
     cy.loginAPI(user.name, user.password)
   })
 
-  it.skip('Comprar carrito exitosamente y visualizar orden de compra', () => {
-    cy.buyAndVisualizeOrder();
-  })
 
   it('Borrar item del carrito | Matias Crespo', () => {
     cy.eliminar_carrito();
@@ -25,7 +22,7 @@ describe('Casos de prueba de FRONT', () => {
 
 
 
-  it('Comprar carrito exitosamente y visualizar orden de compra | Magali Gonzalez', function () {
+  it('Comprar carrito exitosamente y visualizar orden de compra', function () {
     cy.deleteCartAPI(user.userID, user.token)
 
     cy.visit(url.login)

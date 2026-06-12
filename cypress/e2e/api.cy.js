@@ -48,14 +48,14 @@ it('API | Obtener libro con ID inexistente | Facundo Sosa', () => {
     });
 });
 
-it('API | Autenticación con credenciales válidas | Facundo Sosa', () => {
+it('API | Autenticación con credenciales válidas | Magali Eyen', () => {
     cy.loginByApi("https://app.bookdbqa.online/api", user.name, user.password);
 });
 
-it('API | Autenticación con credenciales inválidas | Magali', () => {
+it('API | Autenticación con credenciales inválidas | Magali Eyen', () => {
     cy.invalidAPILogin(envUrls.api, user.name)
 });
 
-it('Agregar libro a favoritos sin credenciales API 4 | Magali Gonzalez', () => {
+it('Agregar libro a favoritos sin credenciales API 4 | Facundo Sosa', () => {
     cy.postToggleWishlistAPI(user.userId, user.wishlistBookId, '', 401)
 })
